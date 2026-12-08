@@ -15,7 +15,7 @@
   on more than one place (also a decal alone on a mirrored half).
 - Projects keep their decals: saving the .blend packs the decal images into it; opening it puts decals missing from
   the Library back there (another picture under the same name: the decal comes back as `name_2`).
-- Pro: Wrap round curves, text decals, plates with corner dots, Age, Copy Look, Arrange and Array, Import Sheet,
+- Pro: three kinds of decal mesh (Flat, Planar, Wrap round curves), text decals, plates with corner dots, Age, Copy Look, Arrange and Array, Import Sheet,
   Cards + Atlas (one atlas per model, tightly packed and filled; any UVs, armature weights, shape keys),
   Check, Export FBX.
 - Pro: a text placed on the model is saved in the Library as a normal decal (`text_<YOUR_TEXT>`); editing it keeps
