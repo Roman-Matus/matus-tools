@@ -28,7 +28,9 @@ Two versions from one code base:
 | Original colours or Set Color, Opacity | ✓ | ✓ |
 | Order of overlapping decals (Bring to Front / Send to Back) | ✓ | ✓ |
 | Bake to Texture | up to 2048 | up to 8192 |
-| Wrap: decals bend round curves like stickers | | ✓ |
+| Flat decals: one card of 2 triangles | ✓ | ✓ |
+| Planar decals: a 5 mm grid bent to gentle curves, flat parts merged | | ✓ |
+| Wrap decals: bend round curves like stickers | | ✓ |
 | Text decals in any font, one or two lines | | ✓ |
 | Plates with rounded corners and corner dots | | ✓ |
 | Age: faded, worn decals | | ✓ |
@@ -39,7 +41,8 @@ Two versions from one code base:
 | Check: decals over an edge, across a fold, too small, on shared UVs | | ✓ |
 | Export FBX | | ✓ |
 
-Scenes made in Lite open in Pro as they are. When Pro is enabled, Lite switches itself off, and on its first run Pro
+Scenes made in Lite open in Pro as they are: Lite decals are **Flat** decals and keep their mesh in Pro (one card of
+2 triangles); switch them to Planar or Wrap in Pro when you want. When Pro is enabled, Lite switches itself off, and on its first run Pro
 takes over the decals of the Lite library.
 
 ## Install
@@ -68,8 +71,9 @@ To remove: Edit > Preferences > Add-ons > Decal Placer > the arrow menu > Uninst
 
 - Each placed decal is its own object, `MK_<name>`, in the **Decals** collection: a thin mesh card with your image
   in its material, 0.05 mm above the surface by default (**Surface Offset** in the Place panel).
-  Lite: always a flat card of 2 triangles. Pro Planar: a 5 mm grid on the model at any Size, bent to the surface;
-  flat stretches merge, so a flat area is 2 triangles and a curve gets strips across the bend.
+  Lite: always a flat card of 2 triangles. Pro: three kinds of decal mesh, chosen in the Place panel:
+  **Flat** (2 triangles, for flat panels), **Planar** (a 5 mm grid on the model at any Size, bent to gentle curves;
+  flat stretches merge, a curve gets strips across the bend) and **Wrap** (a sticker round curves).
 - Every decal is a child of its model: it moves, rotates and scales with the model.
 - **Render in Blender** shows these cards as placed: nothing to build.
 - **Build** turns them into one decal mesh with an atlas (**Cards + Atlas**) or paints them into the colour texture of
@@ -151,7 +155,7 @@ Opacity and Age live in the decal material: switch the viewport to Material Prev
 | Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. Mirror X, Mirror Y and Readable are off by default. |
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
-| Planar / Wrap (Pro) | **Planar**: a card projected straight onto the surface: a 5 mm grid on the model at any Size, bent to gentle curves, flat stretches merged (a flat area = 2 triangles). **Wrap**: like a sticker, the decal lies on the surface and bends round curves; **Wrap Limit** says how far round a curve, **Bridge Gaps** lets it cross small gaps between parts. |
+| Flat / Planar / Wrap (Pro) | **Flat**: one flat card of 2 triangles, for flat panels. **Planar**: a card projected straight onto the surface: a 5 mm grid on the model at any Size, bent to gentle curves, flat stretches merged (a flat area = 2 triangles). Flat and Planar bake the same way, projected straight. **Wrap**: like a sticker, the decal lies on the surface and bends round curves; **Wrap Limit** says how far round a curve, **Bridge Gaps** lets it cross small gaps between parts. |
 | Arrange (Pro) | **Align to Edge** turns decals parallel to the nearest edge; **Align** / **Distribute** put 3 or more on one line / evenly spaced. **Array**: a live row from one decal, count, gap and direction stay editable; Dissolve makes separate decals, Delete removes the row. |
 
 ## Output
