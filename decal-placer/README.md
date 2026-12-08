@@ -67,7 +67,9 @@ To remove: Edit > Preferences > Add-ons > Decal Placer > the arrow menu > Uninst
 ## What a placed decal is
 
 - Each placed decal is its own object, `MK_<name>`, in the **Decals** collection: a thin mesh card with your image
-  in its material. It follows the surface, 0.05 mm above it by default (**Surface Offset** in the Place panel).
+  in its material, 0.05 mm above the surface by default (**Surface Offset** in the Place panel).
+  Lite: always a flat card of 2 triangles. Pro Planar: a 5 mm grid on the model at any Size, bent to the surface;
+  flat stretches merge, so a flat area is 2 triangles and a curve gets strips across the bend.
 - Every decal is a child of its model: it moves, rotates and scales with the model.
 - **Render in Blender** shows these cards as placed: nothing to build.
 - **Build** turns them into one decal mesh with an atlas (**Cards + Atlas**) or paints them into the colour texture of
@@ -146,10 +148,10 @@ Opacity and Age live in the decal material: switch the viewport to Material Prev
 | Setting | |
 |---|---|
 | Model | The model new decals go on. Selecting a model in the viewport puts it here; selecting a decal shows its model. Every decal remembers its own model, also when the model is renamed. |
-| Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. |
+| Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. Mirror X, Mirror Y and Readable are off by default. |
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
-| Planar / Wrap (Pro) | **Planar**: a flat card over the surface. **Wrap**: like a sticker, the decal lies on the surface and bends round curves; **Wrap Limit** says how far round a curve, **Bridge Gaps** lets it cross small gaps between parts. |
+| Planar / Wrap (Pro) | **Planar**: a card projected straight onto the surface: a 5 mm grid on the model at any Size, bent to gentle curves, flat stretches merged (a flat area = 2 triangles). **Wrap**: like a sticker, the decal lies on the surface and bends round curves; **Wrap Limit** says how far round a curve, **Bridge Gaps** lets it cross small gaps between parts. |
 | Arrange (Pro) | **Align to Edge** turns decals parallel to the nearest edge; **Align** / **Distribute** put 3 or more on one line / evenly spaced. **Array**: a live row from one decal, count, gap and direction stay editable; Dissolve makes separate decals, Delete removes the row. |
 
 ## Output
