@@ -127,7 +127,7 @@ Where decals overlap, the higher one is on top. The order is the height of each 
 
 | | |
 |---|---|
-| Starter pack | 50 decals made for Decal Placer: markers, visors, arrows, hazard stripes, warning signs and labels, service texts. White parts take the colour of Set Color. |
+| Starter pack | 50 decals made for Decal Placer (CC0): markers, visors, arrows, hazard stripes, warning signs and labels, service texts. White parts take the colour of Set Color. |
 | Add Images | Your PNG / JPG / TGA / TIFF / WEBP. Background: keep as is, remove a plain background, or stencil by brightness. Real size from **Pixels per mm** (400 px at 4 px/mm = 100 mm); empty margins trimmed. |
 | Search, All / Placed | Narrow the picture grid by name, or show only the decals placed in this scene. |
 | Rename / Remove / folder | Rename or remove the chosen decal; the folder button opens the library folder. |
@@ -209,6 +209,8 @@ UV islands the decal shows on **every** place that uses that area, and on a mirr
 The Scout Robot in the images is shown for demonstration only, with its own decal set; it is not included with the
 add-on. Scout Robot: concept, design, blueprints and 3D: Roman Matus. Made for Colonize Mars / Thrive Game Studio.
 Shown with permission. © Thrive Game Studio.
+
+Code: GPL-3.0-or-later. Starter decals: CC0-1.0.
 
 [Release notes](CHANGELOG.md) · [Report a bug](https://github.com/Roman-Matus/matus-tools/issues/new/choose)
 
