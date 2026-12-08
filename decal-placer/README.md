@@ -22,7 +22,7 @@ Two versions from one code base:
 | | Lite | Pro |
 |---|:-:|:-:|
 | Your own PNG / JPG decals, library with search, 50 starter decals | ✓ | ✓ |
-| Place on the surface: wheel rotate, Ctrl+wheel size, R snap 90°, A align to edge | ✓ | ✓ |
+| Place on the surface: wheel rotate, Ctrl+wheel size, A align to edge | ✓ | ✓ |
 | Move (G), turn (R), resize (S), delete, duplicate placed decals | ✓ | ✓ |
 | Mirror X / Y, several models in one scene | ✓ | ✓ |
 | Original colours or Set Color, Opacity | ✓ | ✓ |
@@ -88,7 +88,6 @@ To remove: Edit > Preferences > Add-ons > Decal Placer > the arrow menu > Uninst
 | Wheel | Rotate |
 | Ctrl + Wheel | Size |
 | Shift | Fine steps |
-| R | Snap the rotation to 90° |
 | A | Align to the nearest edge of the model |
 | Left click | Drop (placing: and take the next one) / confirm |
 | Right click, Esc | Finish / cancel |

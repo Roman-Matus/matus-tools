@@ -46,7 +46,6 @@ To remove: Edit > Preferences > Add-ons > Decal Placer Lite > the arrow menu > U
 | Wheel | Rotate |
 | Ctrl + Wheel | Size |
 | Shift | Fine steps |
-| R | Snap the rotation to 90° |
 | A | Align to the nearest edge of the model |
 | Left click | Drop (placing: and take the next one) / confirm |
 | Right click, Esc | Finish / cancel |
