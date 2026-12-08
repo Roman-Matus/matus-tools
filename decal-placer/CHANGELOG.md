@@ -4,7 +4,7 @@
 
 - Two versions: **Decal Placer Lite** (free) and **Decal Placer Pro**. Lite switches itself off when Pro is enabled;
   Pro takes over the Lite library and opens Lite scenes as they are.
-- Your own PNG / JPG decals placed on the surface with the mouse: rotate, size, snap, align to edge; move, turn,
+- Your own PNG / JPG decals placed on the surface with the mouse: rotate, size, align to edge; move, turn,
   resize, delete, duplicate placed decals; mirror X / Y; several models in one scene.
 - Starter pack of 50 decals: markers, visors, arrows, hazard stripes, warning signs and labels, service texts.
 - Original colours or Set Color (white parts only), Opacity.
