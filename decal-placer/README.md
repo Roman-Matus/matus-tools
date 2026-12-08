@@ -64,6 +64,15 @@ To remove: Edit > Preferences > Add-ons > Decal Placer > the arrow menu > Uninst
 
 ![Four panels in one tab: Library, Decal, Place, Output](images/03_pipeline.jpg)
 
+## What a placed decal is
+
+- Each placed decal is its own object, `MK_<name>`, in the **Decals** collection: a thin mesh card with your image
+  in its material. It follows the surface, 0.05 mm above it by default (**Surface Offset** in the Place panel).
+- Every decal is a child of its model: it moves, rotates and scales with the model.
+- **Render in Blender** shows these cards as placed: nothing to build.
+- **Build** turns them into one decal mesh with an atlas (**Cards + Atlas**) or paints them into the colour texture of
+  the model (**Bake to Texture**); **Edit Decals** / **Show Result** switch between the cards and the built result.
+
 ## Placing and editing
 
 | Key | While placing (Place Decal) or moving (G) |
