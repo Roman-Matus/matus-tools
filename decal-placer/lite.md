@@ -32,8 +32,8 @@ To remove: Edit > Preferences > Add-ons > Decal Placer Lite > the arrow menu > U
 
 ## What a placed decal is
 
-- Each placed decal is its own object, `MK_<name>`, in the **Decals** collection: a thin mesh card with your image
-  in its material. It follows the surface, 0.05 mm above it by default (**Surface Offset** in the Place panel).
+- Each placed decal is its own object, `MK_<name>`, in the **Decals** collection: a flat mesh card of 2 triangles
+  with your image in its material, 0.05 mm above the surface by default (**Surface Offset** in the Place panel).
 - Every decal is a child of its model: it moves, rotates and scales with the model.
 - **Render in Blender** shows these cards as placed: nothing to build.
 - **Build** (Bake to Texture) paints them into the colour texture of the model; **Edit Decals** / **Show Result**
@@ -105,11 +105,12 @@ Opacity lives in the decal material: switch the viewport to Material Preview to 
 | Setting | |
 |---|---|
 | Model | The model new decals go on. Selecting a model in the viewport puts it here; selecting a decal shows its model. Every decal remembers its own model, also when the model is renamed. |
-| Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. |
+| Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. Mirror X, Mirror Y and Readable are off by default. |
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
 
-Decals are flat cards glued over the surface: exact shapes on flat areas.
+Decals are flat cards (2 triangles), lifted over the highest point of the surface under them: best on flat areas.
+On a curve the card stays flat and its edges stand off the surface; the bake still projects the image straight onto it.
 
 ## Output
 
