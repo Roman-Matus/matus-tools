@@ -28,6 +28,8 @@ Two versions from one code base:
 | Original colours or Set Color, Opacity | ✓ | ✓ |
 | Order of overlapping decals (Bring to Front / Send to Back) | ✓ | ✓ |
 | Bake to Texture | up to 2048 | up to 8192 |
+| Bake a model whose material has only a colour (no texture) | ✓ | ✓ |
+| Bake a model whose Base Color is made of nodes (baked with Cycles first) | | ✓ |
 | Flat decals: one card of 2 triangles | ✓ | ✓ |
 | Planar decals: a 5 mm grid bent to gentle curves, flat parts merged | | ✓ |
 | Wrap decals: bend round curves like stickers | | ✓ |
@@ -162,7 +164,7 @@ Opacity and Age live in the decal material: switch the viewport to Material Prev
 
 | Setting | |
 |---|---|
-| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file. Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed. Planar decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source, 1024, 2048 (Pro: up to 8192). **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
+| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file. No texture in the material: it is made from the material itself, plain colours exactly (each material paints its own faces); Pro also bakes a Base Color made of nodes with Cycles first (colour only). Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed. Planar decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source, 1024, 2048 (Pro: up to 8192). **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
 | Cards + Atlas (Pro) | Every model gets its own decal mesh, atlas (`T_<model>_Decals_Atlas.png`) and material: building one model never changes another. Works with any UV layout, mirrored UVs too. The atlas holds each different decal once, 6 px apart, turned 90° where it packs tighter, and is filled as far as the decals allow; small decals (fine text, small labels) get up to 15 % more pixels per mm, big plain ones up to 15 % fewer. Atlas: Auto (the smallest square or 2:1 size where every decal gets at least the density in px/mm, then filled) or a fixed square size. **Merge into Model** joins the decal mesh into the model; off, it is a separate object that follows the model: parent, armature weights, shape keys. |
 | Edit Decals / Show Result | Switch between the editable decals and the built result. Show Result builds again when the decals changed. |
 | Folder | Where the textures, the atlas and the FBX are saved. Empty: a `decal_output` folder next to the .blend. |

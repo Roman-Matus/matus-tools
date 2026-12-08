@@ -117,7 +117,7 @@ On a curve the card stays flat and its edges stand off the surface; the bake sti
 | Setting | |
 |---|---|
 | Render in Blender | The decals render as placed: nothing to build. |
-| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh, no extra material. The texture is found in the material, or choose the file. Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed and is always the base, so decals never pile up. Decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source (up to 2048), 1024, 2048. **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
+| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh, no extra material. The texture is found in the material, or choose the file; a material with only a colour (no texture) gets a texture made from that colour, each material painting its own faces. Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed and is always the base, so decals never pile up. Decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source (up to 2048), 1024, 2048. **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
 | Edit Decals / Show Result | Switch between the editable decals and the baked result. Show Result bakes again when the decals changed. |
 | Folder | Where the baked textures are saved. Empty: a `decal_output` folder next to the .blend. |
 
