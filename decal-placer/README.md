@@ -49,7 +49,8 @@ takes over the decals of the Lite library.
 
 ## Install
 
-1. Download the zip (`decal_placer_lite-<version>.zip` or `decal_placer_pro-<version>.zip`). Do not unzip it.
+1. Download the zip: Lite (free) **[decal_placer_lite-1.1.0.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.0.zip)**; Pro: the zip from your purchase
+   (`decal_placer_pro-<version>.zip`). Do not unzip it.
 2. Drag the zip into the Blender window and confirm.
    Or: Edit > Preferences > Get Extensions > the arrow menu at the top right > Install from Disk… > choose the zip.
 3. In the 3D View press **N** and open the **Decal Placer** tab.
@@ -59,7 +60,8 @@ To remove: Edit > Preferences > Add-ons > Decal Placer > the arrow menu > Uninst
 
 ## Quick start
 
-1. Select the model in the viewport: it becomes the **Model** at once.
+1. Select the model in the viewport: it becomes the **Model** at once (Place Decal also takes the selected model
+   when the Model field is empty).
 2. **Library**: click the picture and choose a decal. **Add Images** adds your own (several at once).
 3. **Decal**: Original colours or **Set Color**; **Opacity**.
 4. **Place Decal**: the decal follows the cursor on the surface. Left click drops it and takes the next one;
@@ -155,6 +157,7 @@ Opacity and Age live in the decal material: switch the viewport to Material Prev
 | Model | The model new decals go on. Selecting a model in the viewport puts it here; selecting a decal shows its model. Every decal remembers its own model, also when the model is renamed. |
 | Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. Mirror X, Mirror Y and Readable are off by default. |
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
+| Depth | How deep under the decal the bake reaches. **Auto** (default): 30 mm or 30 % of the longer side of the decal, shown next to the button. Auto off: set it by hand — more for big decals on strong curves, less for thin parts with something behind them. Each decal keeps its own. |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
 | Flat / Planar / Wrap (Pro) | **Flat**: one flat card of 2 triangles, for flat panels. **Planar**: a card projected straight onto the surface: a 5 mm grid on the model at any Size, bent to gentle curves, flat stretches merged (a flat area = 2 triangles). Flat and Planar bake the same way, projected straight. **Wrap**: like a sticker, the decal lies on the surface and bends round curves; **Wrap Limit** says how far round a curve, **Bridge Gaps** lets it cross small gaps between parts. |
 | Arrange (Pro) | **Align to Edge** turns decals parallel to the nearest edge; **Align** / **Distribute** put 3 or more on one line / evenly spaced. **Array**: a live row from one decal, count, gap and direction stay editable; Dissolve makes separate decals, Delete removes the row. |
@@ -163,10 +166,10 @@ Opacity and Age live in the decal material: switch the viewport to Material Prev
 
 | Setting | |
 |---|---|
-| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file. No texture in the material: it is made from the material itself, plain colours exactly (each material paints its own faces); Pro also bakes a Base Color made of nodes with Cycles first (colour only). Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed. Planar decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source, 1024, 2048 (Pro: up to 8192). **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
+| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file. No texture in the material: it is made from the material itself, plain colours exactly (each material paints its own faces); Pro also bakes a Base Color made of nodes with Cycles first (colour only). Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed. Planar decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, **Depth** below), side walls stay clean. Resolution: Same as Source, 1024, 2048 (Pro: up to 8192). **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
 | Cards + Atlas (Pro) | Every model gets its own decal mesh, atlas (`T_<model>_Decals_Atlas.png`) and material: building one model never changes another. Works with any UV layout, mirrored UVs too. The atlas holds each different decal once, 6 px apart, turned 90° where it packs tighter, and is filled as far as the decals allow; small decals (fine text, small labels) get up to 15 % more pixels per mm, big plain ones up to 15 % fewer. Atlas: Auto (the smallest square or 2:1 size where every decal gets at least the density in px/mm, then filled) or a fixed square size. **Merge into Model** joins the decal mesh into the model; off, it is a separate object that follows the model: parent, armature weights, shape keys. |
 | Edit Decals / Show Result | Switch between the editable decals and the built result. Show Result builds again when the decals changed. Bake to Texture: the model shows its own material `<material>_<model>_Decals` with the baked texture; Edit Decals puts the original material back (the copy stays in the file). The original material is never changed, so other objects with it stay as they are. |
-| Folder | Where the textures, the atlas and the FBX are saved. Empty: a `decal_output` folder next to the .blend. |
+| Folder | Where the textures, the atlas and the FBX are saved. Empty: a `decal_output` folder next to the .blend (unsaved file: the `output` folder of the decal library). The button at the end of the row opens the folder. |
 | Check (Pro) | Lists decals that hang over an edge, cross a fold, are too small for the texture, or lie on shared UVs. Click one to select it. |
 | Export FBX (Pro) | Each selected model with its decals (and armature) as `<model>_decals.fbx`. The textures it uses (atlas, baked texture, model maps) are copied next to the FBX: the folder can be moved or sent whole. |
 
