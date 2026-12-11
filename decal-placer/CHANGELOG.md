@@ -1,5 +1,17 @@
 # Decal Placer — release notes
 
+## 1.1.0
+
+- Projection **Depth** per decal (Place panel): **Auto** = 30 mm or 30 % of the longer side, or set by hand.
+  Big decals on curved surfaces now bake whole (before: cut 3 cm below the decal).
+- **Place Decal** uses the selected model when the Model field is empty.
+- Button at the end of the **Folder** row opens the output folder. An unsaved file saves into the `output`
+  folder of the decal library.
+- Fix: decal pictures in the chooser were broken after the add-on was disabled and enabled again.
+- Smaller decal material: a plain decal uses 3 nodes, nodes grouped in frames by part.
+- Code clean-up: modules by purpose, Black, Ruff; Lite holds only the code it uses.
+- Tags: Material, Paint (Mesh removed).
+
 ## 1.0.0 — first release
 
 - Two versions: **Decal Placer Lite** (free) and **Decal Placer Pro**. Lite switches itself off when Pro is enabled;

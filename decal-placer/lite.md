@@ -9,7 +9,7 @@ Blender 4.5 and newer.
 
 ## Install
 
-1. Download the zip (`decal_placer_lite-<version>.zip`). Do not unzip it.
+1. Download the zip: **[decal_placer_lite-1.1.0.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.0.zip)** (1.1 MB). Do not unzip it.
 2. Drag the zip into the Blender window and confirm.
    Or: Edit > Preferences > Get Extensions > the arrow menu at the top right > Install from Disk… > choose the zip.
 3. In the 3D View press **N** and open the **Decal Placer** tab.
@@ -19,7 +19,8 @@ To remove: Edit > Preferences > Add-ons > Decal Placer Lite > the arrow menu > U
 
 ## Quick start
 
-1. Select the model in the viewport: it becomes the **Model** at once.
+1. Select the model in the viewport: it becomes the **Model** at once (Place Decal also takes the selected model
+   when the Model field is empty).
 2. **Library**: click the picture and choose a decal. **Add Images** adds your own (several at once).
 3. **Decal**: Original colours or **Set Color**; **Opacity**.
 4. **Place Decal**: the decal follows the cursor on the surface. Left click drops it and takes the next one;
@@ -106,6 +107,7 @@ Opacity lives in the decal material: switch the viewport to Material Preview to 
 | Model | The model new decals go on. Selecting a model in the viewport puts it here; selecting a decal shows its model. Every decal remembers its own model, also when the model is renamed. |
 | Mirror X / Y | Mirrored copies on the other side, in the model's own axes. They follow the original. **Readable**: mirrored texts read normally (off: copies keep the direction of the original — arrows, chevrons). The unlink button makes them separate decals. Mirror X, Mirror Y and Readable are off by default. |
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
+| Depth | How deep under the decal the bake reaches. **Auto** (default): 30 mm or 30 % of the longer side of the decal, shown next to the button. Auto off: set it by hand — more for big decals on strong curves, less for thin parts with something behind them. Each decal keeps its own. |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
 
 Decals are flat cards (2 triangles), lifted over the highest point of the surface under them: best on flat areas.
@@ -116,9 +118,9 @@ On a curve the card stays flat and its edges stand off the surface; the bake sti
 | Setting | |
 |---|---|
 | Render in Blender | The decals render as placed: nothing to build. |
-| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file; a material with only a colour (no texture) gets a texture made from that colour, each material painting its own faces. Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed and is always the base, so decals never pile up. Decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, 3 cm below), side walls stay clean. Resolution: Same as Source (up to 2048), 1024, 2048. **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
+| Bake to Texture | The decals are painted into the colour texture of the model: no extra mesh. The texture is found in the material, or choose the file; a material with only a colour (no texture) gets a texture made from that colour, each material painting its own faces. Each model is saved to its own `T_<model>_BaseColor_Decals.png`; the original texture is never changed and is always the base, so decals never pile up. Decals are projected like engine decals: the image goes on every part under the decal (up to 5 cm above, **Depth** below), side walls stay clean. Resolution: Same as Source (up to 2048), 1024, 2048. **Not for shared or mirrored UVs**: see [below](#shared-and-mirrored-uvs-no-bake-there). |
 | Edit Decals / Show Result | Switch between the editable decals and the baked result. Show Result bakes again when the decals changed. The model shows its own material `<material>_<model>_Decals` with the baked texture; Edit Decals puts the original material back (the copy stays in the file). The original material is never changed, so other objects with it stay as they are. |
-| Folder | Where the baked textures are saved. Empty: a `decal_output` folder next to the .blend. |
+| Folder | Where the baked textures are saved. Empty: a `decal_output` folder next to the .blend (unsaved file: the `output` folder of the decal library). The button at the end of the row opens the folder. |
 
 Output works on the **selected** models: a model counts when the model or one of its decals is selected.
 Building again replaces the earlier result.
