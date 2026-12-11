@@ -15,7 +15,7 @@ Two versions from one code base:
 ![Decal Placer: the model as it is and with decals](images/01_model_vs_decals.jpg)
 
 **Get Lite (free):** <!-- LINKS: Blender Extensions · BlenderKit · Patreon --> links after release
-**Get Pro:** <!-- LINKS: Patreon · BlendSwap · BlenderKit --> links after release
+**Get Pro:** [Patreon](https://www.patreon.com/MatusTools/posts/decal-placer-pro-177935365) <!-- LINKS: BlendSwap · BlenderKit --> · **Watch:** [YouTube Short](https://www.youtube.com/shorts/8iNkcTKdRCA)
 
 ## Lite or Pro
 
