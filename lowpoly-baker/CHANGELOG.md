@@ -1,5 +1,10 @@
 # Lowpoly Baker — release notes
 
+## 0.4.7 — code clean-up
+
+- Code clean-up: removed unused helper wrappers, legacy `bl_info` block, and minor linter warnings (Ruff clean).
+- Update: install the new zip over the old one (Edit → Preferences → Get Extensions → Install from Disk). Your scenes and settings stay as they are.
+
 ## 0.4.6 — faster UV packing, safer ray distances
 
 - Faster: UV packing (Smart UV with Optimize UV on) is many times faster. On a rock with about 150 UV islands it took 25–50 s, now about 3 s. The gaps between islands are still at least the padding you set, and the islands fill the texture a little better than before.
