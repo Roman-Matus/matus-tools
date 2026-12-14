@@ -9,7 +9,7 @@ Blender 4.5 and newer.
 
 ## Install
 
-1. Download the zip: **[decal_placer_lite-1.1.0.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.0.zip)** (1.1 MB). Do not unzip it.
+1. Download the zip: **[decal_placer_lite-1.1.2.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.2.zip)** (1.1 MB). Do not unzip it.
 2. Drag the zip into the Blender window and confirm.
    Or: Edit > Preferences > Get Extensions > the arrow menu at the top right > Install from Disk… > choose the zip.
 3. In the 3D View press **N** and open the **Decal Placer** tab.
@@ -59,7 +59,7 @@ On a selected decal:
 | R | Turn it round its own normal (move the mouse round the decal). Ctrl: 15° steps. |
 | S | Resize it (mouse away from / towards the decal). Ctrl: 0.1 steps. |
 | X, Delete | Delete it with its mirrored copies. |
-| Shift + D | Duplicate: a separate decal with its own mirrored copies. |
+| Shift + D | Duplicate: a separate decal with its own mirrored copies (press **Update**, or move with G / R / S, to split its mirror group). |
 
 On other objects R, S, G and X are Blender's own.
 
@@ -67,6 +67,7 @@ On other objects R, S, G and X are Blender's own.
 - Picking another decal in the Library with decals selected replaces their image and keeps their place, size and look.
 - Size goes from 0.05 to 20 times the library size of the decal (a 60 mm decal: from 3 mm to 1.2 m).
 - **Reset Shape** rebuilds a clean decal if it was bent by hand in Edit Mode.
+- **Update** (Place panel): press it after moving decals with the gizmo or the N panel, after `Shift + D` of a mirrored decal, or after deleting one decal of a mirrored pair in the Outliner. `G`, `R` and `S` do it by themselves.
 
 ## Overlapping decals
 
@@ -89,7 +90,7 @@ Where decals overlap, the higher one is on top. The order is the height of each 
 | Search, All / Placed | Narrow the picture grid by name, or show only the decals placed in this scene. |
 | Rename / Remove / folder | Rename or remove the chosen decal; the folder button opens the library folder. |
 | Library folder | Preferences > Add-ons > Decal Placer Lite > Decal Library. Empty: a library inside the Blender user folder. |
-| Projects keep their decals | Saving the .blend packs the images of the placed decals into it. Opening it puts every decal missing from the Library back there; when the Library has another picture under the same name, the decal comes back as `name_2` and the project uses it. |
+| Projects keep their decals | The image of every placed decal is packed into the .blend on placement. When decals of an opened file are missing from your Library, the Library panel shows **Restore N from File** to put them back there (when the Library has another picture under the same name, the decal comes back as `name_2` and the project uses it). |
 
 ## Decal (look)
 
@@ -109,6 +110,7 @@ Opacity lives in the decal material: switch the viewport to Material Preview to 
 | Size / Surface Offset | Size of new decals or of the selected ones; height above the surface in mm (also the order of overlaps). |
 | Depth | How deep under the decal the bake reaches. **Auto** (default): 30 mm or 30 % of the longer side of the decal, shown next to the button. Auto off: set it by hand — more for big decals on strong curves, less for thin parts with something behind them. Each decal keeps its own. |
 | Bring to Front / Send to Back | Order of overlapping decals, see above. |
+| Update | Put decals back on the surface and update mirror groups after gizmo, N-panel, `Shift + D`, or Outliner edits. |
 
 Decals are flat cards (2 triangles), lifted over the highest point of the surface under them: best on flat areas.
 On a curve the card stays flat and its edges stand off the surface; the bake still projects the image straight onto it.

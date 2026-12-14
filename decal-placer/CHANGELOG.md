@@ -1,5 +1,14 @@
 # Decal Placer — release notes
 
+## 1.1.2
+
+- **Lite:** removed all `bpy.app.handlers` and persistent timers for faster file loading, saving, and viewport performance.
+- **Lite:** added **Update** button in the Place panel to re-conform decals and mirror groups after gizmo, N-panel, `Shift + D`, or Outliner edits (`G`, `R`, and `S` still update automatically).
+- **Lite:** decal images are packed on placement and original materials are preserved while viewing **Show Result**; missing library decals are restored on demand via **Restore from File** in the Library panel.
+- **Lite:** isolated internal operator, panel, and property names (`dpl.*`, `DPL_*`, `dpl_*`) so Lite is completely self-contained.
+- **Pro:** updated compatibility with Lite 1.1.2 (automatically disables Lite on startup when Pro is enabled, and opens Lite scenes seamlessly).
+- Deferred library initialization to add-on registration instead of module import.
+
 ## 1.1.0
 
 - Projection **Depth** per decal (Place panel): **Auto** = 30 mm or 30 % of the longer side, or set by hand.

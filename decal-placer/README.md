@@ -44,12 +44,12 @@ Two versions from one code base:
 | Export FBX | | ✓ |
 
 Scenes made in Lite open in Pro as they are: Lite decals are **Flat** decals and keep their mesh in Pro (one card of
-2 triangles); switch them to Planar or Wrap in Pro when you want. When Pro is enabled, Lite switches itself off, and on its first run Pro
+2 triangles); switch them to Planar or Wrap in Pro when you want. When Pro is enabled, it switches Lite off on startup, and on its first run Pro
 takes over the decals of the Lite library.
 
 ## Install
 
-1. Download the zip: Lite (free) **[decal_placer_lite-1.1.0.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.0.zip)**; Pro: the zip from your purchase
+1. Download the zip: Lite (free) **[decal_placer_lite-1.1.2.zip](https://github.com/Roman-Matus/matus-tools/raw/main/decal-placer/download/decal_placer_lite-1.1.2.zip)**; Pro: the zip from your purchase
    (`decal_placer_pro-<version>.zip`). Do not unzip it.
 2. Drag the zip into the Blender window and confirm.
    Or: Edit > Preferences > Get Extensions > the arrow menu at the top right > Install from Disk… > choose the zip.
@@ -135,7 +135,7 @@ Where decals overlap, the higher one is on top. The order is the height of each 
 | Rename / Remove / folder | Rename or remove the chosen decal; the folder button opens the library folder. |
 | Import Sheet (Pro) | One image with many decals: it opens in the Image Editor with a box round every decal. Click to select, Shift to add, M merges boxes, X deletes, drag on empty space for a new box, +/− change the join distance, Enter imports. |
 | Library folder | Preferences > Add-ons > Decal Placer > Decal Library. Empty: a library inside the Blender user folder. |
-| Projects keep their decals | Saving the .blend packs the images of the placed decals into it. Opening it puts every decal missing from the Library back there; when the Library has another picture under the same name, the decal comes back as `name_2` and the project uses it. |
+| Projects keep their decals | Placed decal images are packed into the .blend. Pro restores missing decals into the Library automatically on file open; Lite shows a **Restore N from File** button in the Library panel. When the Library has another picture under the same name, the decal comes back as `name_2` and the project uses it. |
 
 ## Decal (look)
 
