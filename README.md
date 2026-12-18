@@ -1,7 +1,7 @@
 # Matus Tools
 
 Blender add-ons for making realistic, game-ready assets faster.
-Documentation, release notes and bug reports. The add-ons themselves are sold on [Patreon](https://www.patreon.com/MatusTools), [BlenderKit](https://www.blendkit.com/) and [BlendSwap](https://blendswap.com/). Decal Placer Lite is free on [Blender Extensions](https://extensions.blender.org/add-ons/decal-placer-lite/).
+Documentation, release notes and bug reports. The add-ons themselves are sold on [Patreon](https://www.patreon.com/MatusTools), [BlenderKit](https://www.blendkit.com/) and [BlendSwap](https://blendswap.com/); Lowpoly Baker also on [CGTrader](https://www.cgtrader.com/3d-models/scripts-plugins/modelling/lowpoly-baker-blender-add-on-game-ready-low-poly-and-baking). Decal Placer Lite is free on [Blender Extensions](https://extensions.blender.org/add-ons/decal-placer-lite/).
 
 | Add-on | What it does | Docs |
 |---|---|---|
@@ -15,7 +15,7 @@ Documentation, release notes and bug reports. The add-ons themselves are sold on
 
 ## Links
 
-- Shop: [Patreon](https://www.patreon.com/MatusTools) · [BlenderKit](https://www.blendkit.com/) · [BlendSwap](https://blendswap.com/)
+- Shop: [Patreon](https://www.patreon.com/MatusTools) · [BlenderKit](https://www.blendkit.com/) · [BlendSwap](https://blendswap.com/) · [CGTrader](https://www.cgtrader.com/3d-models/scripts-plugins/modelling/lowpoly-baker-blender-add-on-game-ready-low-poly-and-baking) (Lowpoly Baker)
 - Videos: [YouTube](https://www.youtube.com/@Matus_Tools)
 - News: [X](https://x.com/MatusTools)
 
